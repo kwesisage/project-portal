@@ -1,0 +1,28 @@
+; Engine configuration file.
+; Project PORTAL - initial playable laboratory prototype.
+
+config_version=5
+
+[application]
+
+config/name="Project PORTAL"
+run/main_scene="res://scenes/main.tscn"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[physics]
+
+3d/default_gravity=9.8
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+environment/defaults/default_clear_color=Color(0.012, 0.025, 0.05, 1)
+textures/default_filters/use_nearest_mipmap_filter=false
